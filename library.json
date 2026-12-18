@@ -1,0 +1,12 @@
+{
+  "id": "{2D50B48A-5455-41B3-BF21-46BB132ADC0B}",
+  "author": "FACE GmbH",
+  "name": "Audac",
+  "url": "https://github.com/JLDFACE/Symcon-Audac",
+  "version": "1.1",
+  "build": 2,
+  "date": 1797548400,
+  "compatibility": {
+    "version": "7.0"
+  }
+}

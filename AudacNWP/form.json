@@ -1,0 +1,21 @@
+{
+  "elements": [
+    { "type": "Label", "caption": "Audac NWP-Wandpanel (Dante). Steuerung per UDP Port 8711 – der UDP Socket (Parent) wird automatisch eingestellt." },
+    { "type": "ValidationTextBox", "name": "Host", "caption": "IP-Adresse des Panels" },
+    { "type": "Select", "name": "Device", "caption": "Gerätetyp", "options": [
+      { "caption": "NWP220", "value": "NWP220" },
+      { "caption": "NWP222", "value": "NWP222" }
+    ] },
+    { "type": "NumberSpinner", "name": "Address", "caption": "Geräteadresse (Standard 1)", "minimum": 0, "maximum": 99 },
+    { "type": "NumberSpinner", "name": "PollInterval", "caption": "Status abfragen alle", "suffix": "s", "minimum": 5, "maximum": 3600 },
+    { "type": "CheckBox", "name": "ShowDanteInputs", "caption": "Dante-Eingänge 1–4 als Variablen anlegen" }
+  ],
+  "actions": [
+    { "type": "Button", "caption": "Status jetzt lesen", "onClick": "ANWP_Refresh($id);" },
+    { "type": "Button", "caption": "Bluetooth koppeln", "onClick": "ANWP_BluetoothPair($id);" }
+  ],
+  "status": [
+    { "code": 102, "icon": "active", "caption": "Aktiv" },
+    { "code": 104, "icon": "inactive", "caption": "Keine IP-Adresse eingetragen" }
+  ]
+}

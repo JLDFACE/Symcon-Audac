@@ -1,0 +1,25 @@
+{
+  "id": "{9DF49967-E534-4006-BE58-04E26B727C09}",
+  "name": "Audac SMQ",
+  "type": 3,
+  "vendor": "FACE GmbH",
+  "aliases": [
+    "Audac SMQ350",
+    "Audac SMQ500",
+    "Audac SMQ750",
+    "Audac SMQ1250",
+    "Audac SMA350",
+    "Audac SMA500",
+    "Audac SMA750",
+    "Audac PMQ"
+  ],
+  "parentRequirements": [
+    "{79827379-F36E-4ADA-8A95-5F8D1DC92FA9}"
+  ],
+  "childRequirements": [],
+  "implemented": [
+    "{018EF6B5-AB94-40C6-AA53-46943E824ACF}",
+    "{9082C662-7864-D5CA-863F-53999200D897}"
+  ],
+  "prefix": "ASMQ"
+}

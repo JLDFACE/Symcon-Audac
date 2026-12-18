@@ -1,0 +1,74 @@
+{
+  "elements": [
+    {
+      "type": "Label",
+      "caption": "Audac SMQ/SMA/PMQ-Endstufe. Netzwerk über die Dante-Karte (ANI44XT): Parent = UDP Socket, wird auf Port 8711 gebunden. Mehrere Endstufen hängen am selben UDP Socket."
+    },
+    {
+      "type": "Label",
+      "caption": "Alternativ RS-232 (19200 Baud, 8N1): Parent = Serial Port oder Client Socket zu einem Wandler. Dann bleibt die IP-Adresse leer."
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "Host",
+      "caption": "IP-Adresse (Dante-Karte)"
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "Address",
+      "caption": "Geräteadresse (Q001, Q002 … – steht in Audac Touch)"
+    },
+    {
+      "type": "Select",
+      "name": "Channels",
+      "caption": "Kanäle",
+      "options": [
+        {
+          "caption": "4 (SMQ, PMQ)",
+          "value": 4
+        },
+        {
+          "caption": "2 (SMA)",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "PollInterval",
+      "caption": "Status abfragen alle",
+      "suffix": "s",
+      "minimum": 5,
+      "maximum": 3600
+    },
+    {
+      "type": "CheckBox",
+      "name": "ShowTemperature",
+      "caption": "Temperatur je Ausgang abfragen"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Button",
+      "caption": "Status jetzt lesen",
+      "onClick": "ASMQ_Refresh($id);"
+    }
+  ],
+  "status": [
+    {
+      "code": 102,
+      "icon": "active",
+      "caption": "Aktiv"
+    },
+    {
+      "code": 104,
+      "icon": "inactive",
+      "caption": "Kein aktiver Parent (UDP Socket, Serial Port oder Client Socket verbinden)"
+    },
+    {
+      "code": 201,
+      "icon": "error",
+      "caption": "UDP: IP-Adresse der Dante-Karte fehlt"
+    }
+  ]
+}
